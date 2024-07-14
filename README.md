@@ -1,5 +1,7 @@
 <a name="readme-top"></a>
 
+![p](https://github.com/bell-kevin/cs2130kevinBellHomework15/blob/main/Screenshot%20from%202024-07-14%2015-11-28.png)
+
 # Program - Discrete Probability: Working with large and small populations
 
 I recommend you use the permutations and combinations code you wrote for your previous assignment.  Write a C, C++, Python, or Java program to implement each of the following functions.  For each function, use a long long datatype for all integer variables and a double datatype for all decimal variables.
